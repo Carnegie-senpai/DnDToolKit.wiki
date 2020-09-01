@@ -1,0 +1,2 @@
+The purpose of this is to be a toolkit for DM's to use to help them run their games. The UI is extremely rough right now but I will work on it once I feel the primary features of the toolkit are in a good place. Right now all individual pieces are just separate .py files, but I plan on connecting them through a single overarching controller in the future. Ideally all parts would be accessible through a single application, and perhaps even multiple parts at once. All code is written in Python. 
+
